@@ -99,6 +99,6 @@ The installer doesn't redistribute any node pack or model – it downloads them 
 ## PixelArtistry
 
 - Website: https://pixel-artistry.com
-- YouTube: https://www.youtube.com/@PixelArtistry_
+- YouTube: [youtube.com/@PixelArtistry_](https://www.youtube.com/@PixelArtistry_)
 - X: https://x.com/philippsieben
 - Newsletter FutureFrames: https://pixel-artistry.com/newsletter
